@@ -40,11 +40,9 @@ https://txbuse.t-money.co.kr/
 
 by taxi 25mins
 
-
+#### ![09](https://github.com/limebeach/Manual/raw/master/wiki/from_airport/09.PNG)
 
 Plaese show this to taxi driver
-
-#### ![09](https://github.com/limebeach/Manual/raw/master/wiki/from_airport/09.PNG)
 
 #### ![10](https://github.com/limebeach/Manual/raw/master/wiki/from_airport/10.png)
 
